@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: create-user-api
-  namespace: dev
+  namespace: stage
 spec:
   replicas: 1
   selector:
